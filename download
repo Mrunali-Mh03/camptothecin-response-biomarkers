@@ -1,0 +1,16 @@
+# raw data (too large / third-party licence)
+RNA_seq/
+notebooks/RNA_seq/
+*.csv.gz
+data/*.csv
+data/*.xlsx
+notebooks/*.csv
+notebooks/*.xlsx
+!results/*.csv
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
