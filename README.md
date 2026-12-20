@@ -118,6 +118,7 @@ flowchart LR
     style E fill:#dcfce7,stroke:#15803d,color:#14532d
     style F fill:#fef3c7,stroke:#b45309,color:#78350f
 ```
+The held-out validation tested 31 genes rather than 23: the 23 tissue-adjusted candidates together with the 12 of the original 16 that cleared the expression filter, 4 genes being common to both.
 
 ---
 
@@ -350,7 +351,7 @@ SLFN11 was established before this work, so recovering it is a positive control.
 | Costello et al., *Nat Biotechnol* 2014 | Of 44 benchmarked algorithms, expression was the best single data type | Justification for expression-only input |
 | Kurilov et al., *Sci Rep* 2020 | Tissue type is predictable with high accuracy; drug response is not | Early warning that tissue is the easy signal |
 | Huang et al., *PLoS Comput Biol* 2020 | TG-LASSO tunes the penalty per tissue; conventional ways of adding tissue did not improve prediction | Explains why the tissue covariate had no effect here |
-| Lloyd et al., *PLoS Comput Biol* 2021 | Pan-cancer models predict between-tissue response well (ρ 0.88–0.98) but only 5 of 10 cancer types show within-tissue signal | Basis for the within-tissue metrics |
+| Lloyd et al., *PLoS Comput Biol* 2021 | Pan-cancer models predict between-tissue response well (ρ 0.88-0.98) but only 5 of 10 cancer types show within-tissue signal | Basis for the within-tissue metrics |
 
 ## Repository
 
@@ -358,7 +359,6 @@ SLFN11 was established before this work, so recovering it is a positive control.
 notebooks/
   01_camptothecin_response_modelling.ipynb   first pass
   02_camptothecin_pipeline_v2.ipynb          audit, specificity, proliferation
-  03_closing_open_questions.ipynb            same analyses, runnable standalone
 results/        gene tables from notebook 01
 results_v2/     tables from notebook 02, including the full GSEA output
 figures/        plots from notebook 01
@@ -381,7 +381,7 @@ Python, pandas, NumPy, scikit-learn, SciPy, statsmodels, matplotlib, seaborn, My
 
 ## Author
 
-Mrunali Mhatre, MSc Bioinformatics, D.Y. Patil Deemed to be University, Navi Mumbai.
+Mrunali Mhatre, MSc Bioinformatics.
 
 ## References
 
