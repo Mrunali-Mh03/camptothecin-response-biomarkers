@@ -357,14 +357,14 @@ SLFN11 was established before this work, so recovering it is a positive control.
 
 ```
 notebooks/
-  01_camptothecin_response_modelling.ipynb   first pass
-  02_camptothecin_pipeline_v2.ipynb          audit, specificity, proliferation
-results/        gene tables from notebook 01
-results_v2/     tables from notebook 02, including the full GSEA output
-figures/        plots from notebook 01
-figures_v2/     plots from notebook 02
+  01_camptothecin_response_modelling.ipynb   #first pass
+  02_camptothecin_pipeline_v2.ipynb          #audit, specificity, proliferation
+results/        #gene tables from notebook 01
+results_v2/     #tables from notebook 02, including the full GSEA output
+figures/        #plots from notebook 01
+figures_v2/     #plots from notebook 02
 docs/literature_review.md
-data/README.md  download instructions for the raw data
+data/README.md  #download instructions for the raw data
 ```
 
 ## Running it
