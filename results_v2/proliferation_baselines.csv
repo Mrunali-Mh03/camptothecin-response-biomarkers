@@ -1,0 +1,5 @@
+Model,CV_R2_mean,CV_R2_sd,Test_R2
+Proliferation only,0.003,0.009,0.047
+Proliferation + tissue,0.239,0.055,0.281
+SLFN11 + proliferation,0.268,0.041,0.222
+SLFN11 + proliferation + tissue,0.408,0.053,0.422

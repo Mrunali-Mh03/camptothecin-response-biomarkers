@@ -1,0 +1,11 @@
+drug,mechanism,n_test,rho_drug_vs_camptothecin,model_rho_observed,model_rho_expected_if_general,excess_over_expected,p
+Camptothecin,TOP1,189,1.000,0.766,0.766,0.000,0.000
+LMP744,TOP1,140,0.865,0.733,0.662,0.071,0.000
+Topotecan,TOP1,140,0.893,0.733,0.684,0.049,0.000
+Irinotecan,TOP1,189,0.925,0.730,0.709,0.022,0.000
+Cisplatin,DNA crosslinker,153,0.845,0.726,0.647,0.079,0.000
+SN-38,TOP1,188,0.881,0.702,0.674,0.028,0.000
+Vinblastine,microtubule,149,0.634,0.555,0.485,0.070,0.000
+Paclitaxel,microtubule,187,0.565,0.436,0.433,0.004,0.000
+Docetaxel,microtubule,133,0.549,0.424,0.421,0.003,0.000
+Trametinib,MEK (cytostatic),189,0.046,-0.072,0.035,-0.108,0.324

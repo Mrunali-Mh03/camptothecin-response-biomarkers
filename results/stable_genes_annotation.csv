@@ -1,0 +1,27 @@
+Gene_Symbol,ensembl_gene_id,name,type_of_gene,entrezgene
+SLFN11,ENSG00000172716,schlafen family member 11,protein-coding,91607
+RPL22L1,ENSG00000163584,ribosomal protein L22 like 1,protein-coding,200916
+LINC02088,ENSG00000227685,long intergenic non-protein coding RNA 2088,,
+NEK7,ENSG00000151414,NIMA related kinase 7,protein-coding,140609
+DUX4L50,ENSG00000232815,double homeobox 4 like 50 (pseudogene),,
+MIR1247,ENSG00000283857,microRNA 1247,ncRNA,100302145
+LINC01399,ENSG00000233080,long intergenic non-protein coding RNA 1399,,
+CASS4,ENSG00000087589,Cas scaffold protein family member 4,protein-coding,57091
+RN7SL346P,ENSG00000240470,"RNA, 7SL, cytoplasmic 346, pseudogene",pseudo,106479350
+HNRNPA1P35,ENSG00000225695,heterogeneous nuclear ribonucleoprotein A1 pseudogene 35,,
+LDHB,ENSG00000111716,lactate dehydrogenase B,protein-coding,3945
+SINHCAFP1,ENSG00000263829,SINHCAF pseudogene 1,,
+OR10J6P,ENSG00000158731,olfactory receptor family 10 subfamily J member 6 pseudogene,pseudo,401973
+POFUT1,ENSG00000101346,protein O-fucosyltransferase 1,protein-coding,23509
+SLC16A8,ENSG00000100156,solute carrier family 16 member 8,protein-coding,23539
+IRAK1BP1,ENSG00000146243,interleukin 1 receptor associated kinase 1 binding protein 1,protein-coding,134728
+RPP25L,ENSG00000164967,ribonuclease P/MRP subunit p25 like,protein-coding,138716
+EEF2,ENSG00000167658,eukaryotic translation elongation factor 2,protein-coding,1938
+MC3R,ENSG00000124089,melanocortin 3 receptor,protein-coding,4159
+LINC02567,ENSG00000237552,long intergenic non-protein coding RNA 2567,,
+KRT18P41,ENSG00000253219,keratin 18 pseudogene 41,pseudo,345430
+C7orf57,ENSG00000164746,chromosome 7 open reading frame 57,protein-coding,136288
+GSTA1,ENSG00000243955,glutathione S-transferase alpha 1,protein-coding,2938
+PRODH,ENSG00000100033,proline dehydrogenase 1,protein-coding,5625
+NOS1AP,ENSG00000198929,nitric oxide synthase 1 adaptor protein,protein-coding,9722
+OCM2,ENSG00000135175,oncomodulin 2,protein-coding,4951

@@ -1,0 +1,15 @@
+Cell lines: 943 (train 754, test 189); tissues: 19
+Genes: 36416 -> 14977 expressed protein-coding -> 5000 used in models
+
+Nested CV R2 (training set):
+  Tissue only                    0.241 ± 0.051   (test 0.281)
+  SLFN11 only                    0.268 ± 0.042   (test 0.213)
+  SLFN11 + tissue                0.407 ± 0.054   (test 0.423)
+  Elastic Net (genes)            0.470 ± 0.041   (test 0.534)
+  Elastic Net (genes + tissue)   0.470 ± 0.041   (test 0.534)
+
+Gain from genes over SLFN11 + tissue (CV R2): +0.063
+Unseen tissues, median within-tissue Spearman: EN 0.57, SLFN11-only 0.45
+SLFN11 negative in 17/18 tissues
+Tissue-adjusted stable candidates: 23
+Candidates replicated on test set: 4/31 -> ['SLFN11', 'CRYAB', 'PEA15', 'SLC38A5']

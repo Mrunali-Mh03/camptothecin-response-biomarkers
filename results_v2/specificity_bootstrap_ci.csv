@@ -1,0 +1,11 @@
+drug,mechanism,excess_median,ci_low,ci_high,excludes_zero
+Cisplatin,DNA crosslinker,0.08,0.01,0.141,True
+LMP744,TOP1,0.071,-0.008,0.136,False
+Vinblastine,microtubule,0.069,-0.045,0.169,False
+Topotecan,TOP1,0.048,-0.018,0.11,False
+SN-38,TOP1,0.028,-0.024,0.074,False
+Irinotecan,TOP1,0.022,-0.021,0.059,False
+Docetaxel,microtubule,0.001,-0.145,0.128,False
+Paclitaxel,microtubule,0.0,-0.111,0.099,False
+Camptothecin,TOP1,0.0,0.0,0.0,False
+Trametinib,MEK (cytostatic),-0.107,-0.256,0.049,False

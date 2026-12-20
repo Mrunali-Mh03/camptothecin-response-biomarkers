@@ -1,0 +1,5 @@
+Gene,test_r_tissue_only,test_r_tissue_and_proliferation,test_p,train_r_adjusted
+SLFN11,-0.4585,-0.4752,0.0,-0.4902
+CRYAB,0.2867,0.2979,0.0,0.2072
+PEA15,0.2601,0.2121,0.0034,0.1425
+SLC38A5,-0.2457,-0.2305,0.0014,-0.137
