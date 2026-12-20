@@ -115,8 +115,8 @@ flowchart LR
     F["1<br/>SLFN11, already<br/>a known marker"]
 
     A --> B --> C --> D --> E --> F
-    style E fill:#dcfce7,stroke:#15803d
-    style F fill:#fef3c7,stroke:#b45309
+    style E fill:#dcfce7,stroke:#15803d,color:#14532d
+    style F fill:#fef3c7,stroke:#b45309,color:#78350f
 ```
 
 ---
