@@ -128,7 +128,7 @@ The held-out validation tested 31 genes rather than 23: the 23 tissue-adjusted c
 
 Cleaning retained the 36,416 genes measured by both Broad and Sanger. After matching to camptothecin response and an 80/20 split, Ridge, Lasso, Elastic Net and Random Forest all produced workable models, with Random Forest best at test R² 0.55.
 
-Stability selection then refit Elastic Net 25 times across different slices of the training data, keeping genes chosen in at least 80% of runs. That produced 26 stable genes, 16 of them protein-coding. SLFN11 was selected 25 times out of 25, with a correlation of −0.51.
+Stability selection then refit Elastic Net 25 times across different slices of the training data, keeping genes chosen in at least 80% of runs. That produced 26 stable genes, 16 of them protein-coding. SLFN11 was selected 25 times out of 25, with a correlation of -0.51.
 
 At that point the analysis had a model explaining half the variance and 16 candidate biomarkers, and stopping there would have been easy.
 
@@ -180,7 +180,7 @@ Adding tissue to the gene model changed nothing to three decimal places. The pen
 
 Holding out whole tissues forces prediction on cancer types absent from training.
 
-Pooled R² was 0.462, marginally below the 0.470 from random splits. Median within-tissue Spearman was 0.57 for the gene model against 0.45 for SLFN11 alone, with the gene model ahead in 15 of 18 tissues. The gap was widest in large intestine (0.66 against −0.11) and digestive system (0.51 against 0.09).
+Pooled R² was 0.462, marginally below the 0.470 from random splits. Median within-tissue Spearman was 0.57 for the gene model against 0.45 for SLFN11 alone, with the gene model ahead in 15 of 18 tissues. The gap was widest in large intestine (0.66 against -0.11) and digestive system (0.51 against 0.09).
 
 ![Within-tissue performance](figures_v2/03_unseen_tissue_within_spearman.png)
 
@@ -196,7 +196,7 @@ Applying the camptothecin model unchanged to other drugs appears convincing:
 | LMP744 | TOP1 | 0.733 |
 | Irinotecan | TOP1 | 0.730 |
 | SN-38 | TOP1 | 0.702 |
-| Trametinib | MEK | −0.072 (p = 0.32) |
+| Trametinib | MEK | -0.072 (p = 0.32) |
 
 ![Transfer across drugs](figures_v2/07_cross_drug_check.png)
 
@@ -207,16 +207,16 @@ The corrected test asks whether each drug exceeds what the drug-to-drug correlat
 | Drug | Mechanism | Excess over expected | 95% CI |
 |---|---|---|---|
 | Cisplatin | DNA crosslinker | +0.080 | [+0.010, +0.141] |
-| LMP744 | TOP1 | +0.071 | [−0.008, +0.136] |
-| Vinblastine | microtubule | +0.069 | [−0.045, +0.169] |
-| Topotecan | TOP1 | +0.048 | [−0.018, +0.110] |
-| SN-38 | TOP1 | +0.028 | [−0.024, +0.074] |
-| Irinotecan | TOP1 | +0.022 | [−0.021, +0.059] |
-| Docetaxel | microtubule | +0.001 | [−0.145, +0.128] |
-| Paclitaxel | microtubule | +0.000 | [−0.111, +0.099] |
-| Trametinib | MEK | −0.107 | [−0.256, +0.049] |
+| LMP744 | TOP1 | +0.071 | [-0.008, +0.136] |
+| Vinblastine | microtubule | +0.069 | [-0.045, +0.169] |
+| Topotecan | TOP1 | +0.048 | [-0.018, +0.110] |
+| SN-38 | TOP1 | +0.028 | [-0.024, +0.074] |
+| Irinotecan | TOP1 | +0.022 | [-0.021, +0.059] |
+| Docetaxel | microtubule | +0.001 | [-0.145, +0.128] |
+| Paclitaxel | microtubule | +0.000 | [-0.111, +0.099] |
+| Trametinib | MEK | -0.107 | [-0.256, +0.049] |
 
-TOP1 drugs averaged +0.034 excess against +0.026 for microtubule drugs. The difference is +0.018 with a 95% CI of [−0.065, +0.118], which contains zero.
+TOP1 drugs averaged +0.034 excess against +0.026 for microtubule drugs. The difference is +0.018 with a 95% CI of [-0.065, +0.118], which contains zero.
 
 ![Bootstrap intervals](figures_v2/10_specificity_bootstrap.png)
 
@@ -238,16 +238,16 @@ GDSC publishes no doubling times, so a proliferation score was built from the Ha
 | Proliferation + tissue | 0.239 |
 | SLFN11 + proliferation + tissue | 0.408 |
 
-Proliferation alone explains essentially nothing despite correlating with response at ρ = −0.177 (p = 4 × 10⁻⁸). Adding it to tissue moves R² from 0.241 to 0.239; adding it to SLFN11 plus tissue moves 0.407 to 0.408.
+Proliferation alone explains essentially nothing despite correlating with response at ρ = -0.177 (p = 4 × 10-⁸). Adding it to tissue moves R² from 0.241 to 0.239; adding it to SLFN11 plus tissue moves 0.407 to 0.408.
 
 The candidate genes are equally unaffected:
 
 | Gene | Tissue adjusted | Tissue + proliferation adjusted |
 |---|---|---|
-| SLFN11 | −0.459 | −0.475 |
+| SLFN11 | -0.459 | -0.475 |
 | CRYAB | +0.287 | +0.298 |
 | PEA15 | +0.260 | +0.212 |
-| SLC38A5 | −0.246 | −0.230 |
+| SLC38A5 | -0.246 | -0.230 |
 
 All four survive, and 80% of the model's association with response persists after removing tissue and proliferation together.
 
@@ -261,10 +261,10 @@ SLFN11's correlation with LN_IC50 is negative in 17 of 18 tissues and remains si
 
 | Gene | Train partial r | Test partial r | Test FDR | Origin |
 |---|---|---|---|---|
-| SLFN11 | −0.482 | −0.459 | <0.001 | original 16 |
+| SLFN11 | -0.482 | -0.459 | <0.001 | original 16 |
 | CRYAB | 0.199 | 0.287 | 0.001 | tissue-adjusted selection |
 | PEA15 | 0.158 | 0.260 | 0.003 | tissue-adjusted selection |
-| SLC38A5 | −0.174 | −0.246 | 0.005 | tissue-adjusted selection |
+| SLC38A5 | -0.174 | -0.246 | 0.005 | tissue-adjusted selection |
 
 ![Train vs test replication](figures_v2/05_train_vs_test_validation.png)
 
@@ -274,7 +274,7 @@ None of the three new genes is a DNA-damage response gene.
 
 **PEA15** is also anti-apoptotic, binding FADD so that it cannot assemble apoptotic signalling complexes, and additionally anti-proliferative through sequestering ERK in the cytoplasm. Both properties predict the same direction, so the two cannot be separated in this data.
 
-**SLC38A5** is an amino acid transporter upregulated across cancers to support rapid proliferation; knockdown slows proliferation without killing cells. It marks sensitivity here, exactly as a proliferation marker should for a drug that kills replicating cells, so the proliferation adjustment was expected to remove it. It did not (−0.246 to −0.230). This remains unexplained.
+**SLC38A5** is an amino acid transporter upregulated across cancers to support rapid proliferation; knockdown slows proliferation without killing cells. It marks sensitivity here, exactly as a proliferation marker should for a drug that kills replicating cells, so the proliferation adjustment was expected to remove it. It did not (-0.246 to -0.230). This remains unexplained.
 
 ### Pathways
 
@@ -282,13 +282,13 @@ Pre-ranked GSEA over all 14,977 screened genes, with positive NES indicating hig
 
 | Higher in sensitive | NES | Higher in resistant | NES |
 |---|---|---|---|
-| Myc Targets V2 | 3.06 | Protein Secretion | −2.15 |
-| Myc Targets V1 | 2.96 | UV Response Dn | −2.07 |
-| Allograft Rejection | 2.38 | Myogenesis | −1.95 |
-| Interferon Alpha Response | 2.18 | Epithelial Mesenchymal Transition | −1.88 |
-| Interferon Gamma Response | 1.90 | Hypoxia | −1.84 |
-| E2F Targets | 1.83 | Glycolysis | −1.70 |
-| G2-M Checkpoint | 1.73 | Estrogen Response Early | −1.79 |
+| Myc Targets V2 | 3.06 | Protein Secretion | -2.15 |
+| Myc Targets V1 | 2.96 | UV Response Dn | -2.07 |
+| Allograft Rejection | 2.38 | Myogenesis | -1.95 |
+| Interferon Alpha Response | 2.18 | Epithelial Mesenchymal Transition | -1.88 |
+| Interferon Gamma Response | 1.90 | Hypoxia | -1.84 |
+| E2F Targets | 1.83 | Glycolysis | -1.70 |
+| G2-M Checkpoint | 1.73 | Estrogen Response Early | -1.79 |
 | DNA Repair | 1.36 | | |
 
 The proliferation block (Myc, E2F, G2-M) is the one that explained almost nothing under direct testing.
@@ -315,7 +315,7 @@ Points where a different decision would have been defensible. These are the plac
 | Tissue as one-hot covariate | Directly measures how much tissue accounts for | The penalty zeroes the columns; Huang et al. tune per tissue instead |
 | Mean z-score for the proliferation score | GDSC publishes no doubling times | Cruder than ssGSEA, which weakens a null result |
 | Split stratified by data source | Guards against a Broad/Sanger batch effect | Stratifying by tissue may have suited the final analysis better |
-| Test set used once per analysis | Each use is independent | Across three notebooks, cumulative exposure is arguable |
+| Test set used once per analysis | Each use is independent | Across two notebooks, cumulative exposure is arguable |
 
 ---
 
