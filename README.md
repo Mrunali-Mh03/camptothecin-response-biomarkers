@@ -53,8 +53,8 @@ flowchart TD
     Q2 -->|"No. TOP1 minus microtubule excess<br/>is 0.018, CI contains zero"| Q3
     Q3 -->|"No. Proliferation alone gives R2 0.003<br/>and candidates survive adjusting for it"| R
 
-    style S fill:#d1fae5,stroke:#047857
-    style R fill:#f3e8ff,stroke:#7e22ce
+    style S fill:#d1fae5,stroke:#047857,color:#064e3b
+    style R fill:#f3e8ff,stroke:#7e22ce,color:#3b0764
 ```
 
 ![SLFN11 within each tissue](figures_v2/06_slfn11_within_tissue.png)
