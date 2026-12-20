@@ -97,8 +97,8 @@ flowchart TD
     F --> L
     L --> M
 
-    style F fill:#fee2e2,stroke:#b91c1c
-    style L fill:#dcfce7,stroke:#15803d
+    style F fill:#7f1d1d,stroke:#f87171,color:#fef2f2
+    style L fill:#14532d,stroke:#4ade80,color:#f0fdf4
 ```
 
 The test set is marked in red because it remained sealed until the validation step. Every filter, hyperparameter and gene selection was decided on training data alone.
